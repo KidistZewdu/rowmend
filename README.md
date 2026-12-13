@@ -2,6 +2,10 @@
 
 Review CSV and Excel files before they go into a report or another system. RowMend flags missing entries, duplicate keys, extra spaces and inconsistent capitalization. Each proposed change needs review. Download the cleaned data and a separate change log.
 
+## Demo
+
+The 51-second walkthrough uses the fictional inventory sample to review a missing date, approve two spacing fixes, check the change history, and export a CSV. [Watch the RowMend demo](https://github.com/KidistZewdu/project-demos#rowmend)
+
 ## Run
 
 Use Node.js 22.12 or newer.
