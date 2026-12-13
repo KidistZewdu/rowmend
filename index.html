@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#28182e">
+  <meta name="description" content="Check spreadsheets, review proposed fixes, and export clean data with RowMend.">
+  <title>RowMend · Spreadsheet review</title>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to workspace</a>
+  <div id="app"></div>
+  <input id="file-picker" type="file" accept=".csv,.xlsx,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>
+  <dialog id="export-dialog" aria-labelledby="export-title">
+    <div class="dialog-body">
+      <h2 id="export-title">Export data</h2>
+      <p id="export-summary"></p>
+      <div class="export-options">
+        <button class="button primary" type="button" data-export="xlsx">Excel workbook</button>
+        <button class="button secondary" type="button" data-export="csv">Current sheet as CSV</button>
+      </div>
+    </div>
+    <form method="dialog" class="dialog-footer"><button class="button secondary">Close</button></form>
+  </dialog>
+  <dialog id="batch-dialog" aria-labelledby="batch-title">
+    <div id="batch-content"></div>
+  </dialog>
+  <div id="notice" class="notice" role="status" hidden></div>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>
